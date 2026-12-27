@@ -101,6 +101,8 @@ Review the plan carefully before confirming destruction.
 
 ## DevOps portfolio
 
+See the [complete DevOps portfolio index](PORTFOLIO.md) for a skills matrix and featured project directory.
+
 More hands-on cloud-native learning repositories:
 
 - [Kubernetes learning repository](https://github.com/Keduuu01/Kubernetes) — Kubernetes concepts, manifests, networking, security, monitoring, Helm, GitOps and EKS.
