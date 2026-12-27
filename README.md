@@ -105,17 +105,23 @@ See the [complete DevOps portfolio index](PORTFOLIO.md) for a skills matrix and 
 
 More hands-on cloud-native learning repositories:
 
-- [Kubernetes learning repository](https://github.com/Keduuu01/Kubernetes) — Kubernetes concepts, manifests, networking, security, monitoring, Helm, GitOps and EKS.
-- [EKS Terraform](https://github.com/Keduuu01/EKS-Terraform) — AWS EKS infrastructure project.
-- [Kubernetes microservices deployment](https://github.com/Keduuu01/kubernetes-veeraops-ecommerce-microservices-app) — EKS, Argo CD, ingress and observability deployment guide.
-- [Foodie on GCP](https://github.com/Keduuu01/foodie-gcp-food-delivery) — Terraform, Cloud Run, Firestore and GitHub Actions.
-- [Serverless e-commerce on GCP](https://github.com/Keduuu01/serverless-ecommerce-gcp-sandbox) — serverless cloud architecture and deployment workflows.
+- [Kubernetes learning repository](https://github.com/kedarkulkarni01/Kubernetes) — Kubernetes concepts, manifests, networking, security, monitoring, Helm, GitOps and EKS.
+- [EKS Terraform](https://github.com/kedarkulkarni01/EKS-Terraform) — AWS EKS infrastructure project.
+- [Kubernetes microservices deployment](https://github.com/kedarkulkarni01/kubernetes-veeraops-ecommerce-microservices-app) — EKS, Argo CD, ingress and observability deployment guide.
+- [Foodie on GCP](https://github.com/kedarkulkarni01/foodie-gcp-food-delivery) — Terraform, Cloud Run, Firestore and GitHub Actions.
+- [Serverless e-commerce on GCP](https://github.com/kedarkulkarni01/serverless-ecommerce-gcp-sandbox) — serverless cloud architecture and deployment workflows.
 
 ## Next improvements
 
 - Add Terraform outputs for the instance public IP and website URL.
 - Add automated formatting and validation in CI.
 - Add a verified architecture diagram and deployment evidence after testing.
+
+## Credits and attribution
+
+- Terraform AWS provider: [HashiCorp AWS Provider](https://registry.terraform.io/providers/hashicorp/aws/latest).
+- CI workflow actions: [actions/checkout](https://github.com/actions/checkout) is maintained by GitHub; [hashicorp/setup-terraform](https://github.com/hashicorp/setup-terraform) is maintained by HashiCorp.
+- No third-party source-code author or copied snippet could be reliably identified from the Terraform configuration files in this repository. See [CREDITS.md](CREDITS.md) for attribution notes.
 
 ## License
 

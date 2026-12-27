@@ -23,16 +23,16 @@ I build hands-on projects to practice automating infrastructure and delivery wor
 
 | Project | Focus | Repository |
 |---|---|---|
-| Terraform AWS Web Server | VPC, subnet, routing, security groups, EC2 | [Terraform](https://github.com/Keduuu01/Terraform) |
-| Jenkins CI/CD | Pipeline as code, tests, Docker build and release gate | [Jenkins-CI-CD](https://github.com/Keduuu01/Jenkins-CI-CD) |
-| Docker Projects | Container builds, health checks and Compose | [Docker-Projects](https://github.com/Keduuu01/Docker-Projects) |
-| Ansible Automation | Inventories, playbooks, roles and idempotent configuration | [Ansible-Automation](https://github.com/Keduuu01/Ansible-Automation) |
-| AWS DevOps Projects | Terraform networking foundation on AWS | [AWS-DevOps-Projects](https://github.com/Keduuu01/AWS-DevOps-Projects) |
-| GitHub Actions CI/CD | Automated validation, tests and dependency review | [GitHub-Actions-CI-CD](https://github.com/Keduuu01/GitHub-Actions-CI-CD) |
-| Prometheus & Grafana | Metrics scraping, alert rules and dashboard data source | [Prometheus-Grafana-Monitoring](https://github.com/Keduuu01/Prometheus-Grafana-Monitoring) |
-| Kubernetes | Kubernetes learning and deployment examples | [Kubernetes](https://github.com/Keduuu01/Kubernetes) |
-| EKS Terraform | AWS Kubernetes infrastructure | [EKS-Terraform](https://github.com/Keduuu01/EKS-Terraform) |
-| Kubernetes microservices | Microservices deployment and GitOps practice | [Microservices App](https://github.com/Keduuu01/kubernetes-veeraops-ecommerce-microservices-app) |
+| Terraform AWS Web Server | VPC, subnet, routing, security groups, EC2 | [Terraform](https://github.com/kedarkulkarni01/Terraform) |
+| Jenkins CI/CD | Pipeline as code, tests, Docker build and release gate | [Jenkins-CI-CD](https://github.com/kedarkulkarni01/Jenkins-CI-CD) |
+| Docker Projects | Container builds, health checks and Compose | [Docker-Projects](https://github.com/kedarkulkarni01/Docker-Projects) |
+| Ansible Automation | Inventories, playbooks, roles and idempotent configuration | [Ansible-Automation](https://github.com/kedarkulkarni01/Ansible-Automation) |
+| AWS DevOps Projects | Terraform networking foundation on AWS | [AWS-DevOps-Projects](https://github.com/kedarkulkarni01/AWS-DevOps-Projects) |
+| GitHub Actions CI/CD | Automated validation, tests and dependency review | [GitHub-Actions-CI-CD](https://github.com/kedarkulkarni01/GitHub-Actions-CI-CD) |
+| Prometheus & Grafana | Metrics scraping, alert rules and dashboard data source | [Prometheus-Grafana-Monitoring](https://github.com/kedarkulkarni01/Prometheus-Grafana-Monitoring) |
+| Kubernetes | Kubernetes learning and deployment examples | [Kubernetes](https://github.com/kedarkulkarni01/Kubernetes) |
+| EKS Terraform | AWS Kubernetes infrastructure | [EKS-Terraform](https://github.com/kedarkulkarni01/EKS-Terraform) |
+| Kubernetes microservices | Microservices deployment and GitOps practice | [Microservices App](https://github.com/kedarkulkarni01/kubernetes-veeraops-ecommerce-microservices-app) |
 
 ## How I approach projects
 
@@ -52,6 +52,6 @@ I build hands-on projects to practice automating infrastructure and delivery wor
 
 ## Contact
 
-- GitHub: [@Keduuu01](https://github.com/Keduuu01)
+- GitHub: [@kedarkulkarni01](https://github.com/kedarkulkarni01)
 
 I welcome feedback, collaboration and entry-level DevOps / Cloud Engineering opportunities.

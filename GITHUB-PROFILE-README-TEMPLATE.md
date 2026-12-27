@@ -7,7 +7,7 @@ I enjoy building hands-on projects around cloud infrastructure, CI/CD, container
 - 🌱 Currently strengthening my skills in AWS, Terraform, Docker, Kubernetes and CI/CD.
 - 🛠️ Building practical labs with Jenkins, GitHub Actions, Ansible, Prometheus and Grafana.
 - ☁️ Interested in entry-level DevOps and Cloud Engineering opportunities.
-- 📂 Explore my [project portfolio](https://github.com/Keduuu01/Terraform/blob/main/PORTFOLIO.md).
+- 📂 Explore my [project portfolio](https://github.com/kedarkulkarni01/Terraform/blob/main/PORTFOLIO.md).
 
 ### Tech stack
 
@@ -20,16 +20,16 @@ I enjoy building hands-on projects around cloud infrastructure, CI/CD, container
 
 ### Featured projects
 
-- [Terraform AWS Web Server](https://github.com/Keduuu01/Terraform)
-- [Jenkins CI/CD](https://github.com/Keduuu01/Jenkins-CI-CD)
-- [Docker Projects](https://github.com/Keduuu01/Docker-Projects)
-- [Ansible Automation](https://github.com/Keduuu01/Ansible-Automation)
-- [AWS DevOps Projects](https://github.com/Keduuu01/AWS-DevOps-Projects)
-- [GitHub Actions CI/CD](https://github.com/Keduuu01/GitHub-Actions-CI-CD)
-- [Prometheus & Grafana Monitoring](https://github.com/Keduuu01/Prometheus-Grafana-Monitoring)
+- [Terraform AWS Web Server](https://github.com/kedarkulkarni01/Terraform)
+- [Jenkins CI/CD](https://github.com/kedarkulkarni01/Jenkins-CI-CD)
+- [Docker Projects](https://github.com/kedarkulkarni01/Docker-Projects)
+- [Ansible Automation](https://github.com/kedarkulkarni01/Ansible-Automation)
+- [AWS DevOps Projects](https://github.com/kedarkulkarni01/AWS-DevOps-Projects)
+- [GitHub Actions CI/CD](https://github.com/kedarkulkarni01/GitHub-Actions-CI-CD)
+- [Prometheus & Grafana Monitoring](https://github.com/kedarkulkarni01/Prometheus-Grafana-Monitoring)
 
 ### Let's connect
 
-- GitHub: [@Keduuu01](https://github.com/Keduuu01)
+- GitHub: [@kedarkulkarni01](https://github.com/kedarkulkarni01)
 
 *This profile describes my learning and portfolio work. Project deployment and test status are documented in the individual repositories.*
