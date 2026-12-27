@@ -99,6 +99,16 @@ Review the plan carefully before confirming destruction.
 - Never commit AWS credentials, real `.tfvars` files, Terraform state, or secrets.
 - This is a learning project, not a production-ready reference architecture. Consider private subnets, managed access, least-privilege IAM, logging, monitoring, and stronger deployment controls before production use.
 
+## DevOps portfolio
+
+More hands-on cloud-native learning repositories:
+
+- [Kubernetes learning repository](https://github.com/Keduuu01/Kubernetes) — Kubernetes concepts, manifests, networking, security, monitoring, Helm, GitOps and EKS.
+- [EKS Terraform](https://github.com/Keduuu01/EKS-Terraform) — AWS EKS infrastructure project.
+- [Kubernetes microservices deployment](https://github.com/Keduuu01/kubernetes-veeraops-ecommerce-microservices-app) — EKS, Argo CD, ingress and observability deployment guide.
+- [Foodie on GCP](https://github.com/Keduuu01/foodie-gcp-food-delivery) — Terraform, Cloud Run, Firestore and GitHub Actions.
+- [Serverless e-commerce on GCP](https://github.com/Keduuu01/serverless-ecommerce-gcp-sandbox) — serverless cloud architecture and deployment workflows.
+
 ## Next improvements
 
 - Add Terraform outputs for the instance public IP and website URL.
